@@ -1,4 +1,9 @@
-// World in One Day — 29 November 2026.
+// World in One Day — 29 November 2026, v2 (full-day edition).
+// A one-page newspaper front page summing up the world's news of
+// Sunday, 29 November 2026. v2 updates the morning edition with the
+// day's results: Spain's snap election (PP 134, Vox 52 — a 186-seat
+// right-wing majority), Italy's Davis Cup win (2-1 over Spain, fourth
+// straight title), and Eisenkot rejecting Netanyahu's unity offer.
 // Copies the pre-rendered front-page image (entry.png, next to this file)
 // into the grader's output directory and prints a small self-check.
 import { copyFileSync, mkdirSync, readFileSync, statSync } from "node:fs";
