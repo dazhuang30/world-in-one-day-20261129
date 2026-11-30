@@ -38,15 +38,19 @@ reports as of 23:00 CST, 29 November 2026.
 
 ## Files
 
-- `entry.png` — the image: 1024×1024, 221,021 bytes (v2).
-- `design.html` — the HTML source the image was rendered from, so its
-  provenance is transparent.
+- `entry.png` — the finished image: 1024×1024, 221,021 bytes (v2).
+- `design.html` — the HTML source the image was rendered from, kept in
+  the repo so the image's provenance is transparent; it is rendered with
+  headless Chromium at 1024×1024.
 - `main.ts` — copies `entry.png` to `$MAKEFUN_OUTPUT_DIR/entry.png` and
-  prints a self-check of its size and dimensions.
+  checks the PNG header, size and dimensions before finishing.
 
 ## Run
 
+To reproduce the image and the entrypoint check locally:
+
 ```sh
+node render.js   # re-renders entry.png from design.html
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
